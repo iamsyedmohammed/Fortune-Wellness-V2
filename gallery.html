@@ -62,13 +62,26 @@
         top: 80px;
         left: 0;
         right: 0;
-        background: rgba(14, 13, 11, 0.98);
-        border-bottom: 1px solid #2A2620;
+        background: #12110D;
+        border-bottom: 1px solid #5A4E33;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
         flex-direction: column;
-        padding: 20px 24px;
-        gap: 16px !important;
+        padding: 16px 20px 20px;
+        gap: 6px !important;
+        z-index: 1001;
       }
       .navlinks.open { display: flex !important; }
+      .navlinks a {
+        padding: 12px 16px !important;
+        border-radius: 8px;
+        border-bottom: none !important;
+        font-size: 16px;
+        transition: background 0.2s ease, color 0.2s ease;
+      }
+      .navlinks a:hover {
+        background: rgba(201, 162, 75, 0.12);
+        color: #D8B565 !important;
+      }
       .mobile-toggle { display: inline-flex; }
       .hero-h { font-size: 40px !important; }
     }
