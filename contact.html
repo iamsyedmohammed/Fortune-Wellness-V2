@@ -26,6 +26,10 @@
     }
     a { color: #D8B565; text-decoration: none; transition: color 0.2s ease; }
     a:hover { color: #F0D58E; }
+    .btn-book { transition: all 0.25s ease; }
+    .btn-book:hover { background: #C9A24B !important; border-color: #C9A24B !important; color: #0E0D0B !important; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(201, 162, 75, 0.25); }
+    .btn-book i { transition: transform 0.25s ease; }
+    .btn-book:hover i { transform: translateX(3px); }
     img { display: block; max-width: 100%; }
     .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
     .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px; align-items: stretch; }
@@ -193,7 +197,7 @@
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 14px">
           <a href="tel:+916304511920" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #C9A24B; color: #0E0D0B; font-weight: 700">Call now</a>
-          <a href="https://wa.me/916304511920" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; border: 1px solid #5A4E33; color: #F3EEE4; font-weight: 600">WhatsApp us</a>
+          <a href="https://wa.me/916304511920" target="_blank" rel="noopener" class="btn-book" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; border: 1px solid #5A4E33; color: #F3EEE4; font-weight: 600">WhatsApp us</a>
         </div>
       </div>
     </div>
