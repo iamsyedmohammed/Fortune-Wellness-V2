@@ -606,10 +606,9 @@
       var popup = document.getElementById('offer-popup');
       var closeBtn = document.getElementById('offer-close');
       if (popup) {
-        // Temporarily hidden on mobile and desktop
-        // setTimeout(function () {
-        //   popup.style.display = 'flex';
-        // }, 400);
+        setTimeout(function () {
+          popup.style.display = 'flex';
+        }, 400);
 
         function closePopup() {
           popup.style.display = 'none';
