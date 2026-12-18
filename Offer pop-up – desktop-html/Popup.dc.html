@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Offer pop-up – desktop</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="c01327ff-1741-4073-b8c1-78c8b3e66b82" data-page="Popup.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#D8B565;text-decoration:none}a:hover{color:#F0D58E}
+</style>
+</helmet>
+<div style="width: 1440px; height: 900px; position: relative; overflow: hidden; background: #0E0D0B; font-family: Manrope, system-ui, sans-serif; color: #F3EEE4; line-height: 1.6">
+<!-- page behind, dimmed -->
+<div style="position: absolute; inset: 0; background: #1A1712"></div>
+<div style="position: absolute; inset: 0; background: rgba(6,5,4,0.78)"></div>
+
+<!-- modal -->
+<div role="dialog" aria-modal="true" aria-labelledby="offer-title" style="position: absolute; left: 340px; top: 170px; width: 760px; height: 560px; display: flex; background: #12110D; border: 1px solid #5A4E33; border-radius: 6px; overflow: hidden; box-shadow: 0 40px 80px rgba(0,0,0,0.6)">
+<div style="position: relative; width: 300px; flex-shrink: 0">
+<div data-picture-slot="" style="position: absolute; inset: 0; background: #1C1A15; color: #6E6656; font-size: 13px; display: flex; align-items: center; justify-content: center">Massage photo</div>
+<div style="position: absolute; left: 20px; top: 20px; padding: 6px 14px; border-radius: 999px; background: #C9A24B; color: #0E0D0B; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase">Limited time</div>
+</div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 22px; padding: 48px 48px 44px; position: relative">
+<button aria-label="Close offer" style="position: absolute; right: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3A3426; background: transparent; color: #C8C1B2; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+<span style="font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #C9A24B; font-weight: 600">Special offer · Ameerpet</span>
+<h2 id="offer-title" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 44px; line-height: 1.08">60-minute full body massage</h2>
+<div style="display: flex; align-items: baseline; gap: 12px">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 72px; line-height: 1; color: #D8B565">₹999</span>
+<span style="font-size: 14px; color: #A9A293">limited-time price</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding: 16px 0; border-top: 1px solid #2A2620; border-bottom: 1px solid #2A2620; font-size: 14px; color: #C8C1B2">
+<span style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>1st Mar – 31st Mar, 10 AM – 10 PM</span>
+<span style="display: flex; gap: 10px; align-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C9A24B" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg>Experienced therapists available for booking</span>
+</div>
+<div style="display: flex; gap: 12px; margin-top: auto">
+<a href="tel:+916300020335" style="flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; border-radius: 999px; background: #C9A24B; color: #0E0D0B; font-weight: 700">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>Call now</a>
+<a href="Offers.dc.html" style="flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; border: 1px solid #5A4E33; color: #F3EEE4; font-weight: 600">View all offers</a>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
